@@ -1,4 +1,4 @@
-# emergency_response_app
+# Emergency_response_app
 
 A new Flutter project.
 
