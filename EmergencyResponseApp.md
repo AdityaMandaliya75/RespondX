@@ -1,7 +1,5 @@
 # Smart Emergency Response & Incident Reporting App
 
-**Student ID:** [Enter your StudentID here]
-
 ## 1. Screenshots of all UI screens
 
 ### Home Screen
